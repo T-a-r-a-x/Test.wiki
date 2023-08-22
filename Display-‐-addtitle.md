@@ -1,23 +1,21 @@
 addtitle NR
 
 ```
-# Laatste update: 20211013 ML (comments in rules)
-
-rule "Primo VE - contents 505"
-# MARC-tag 505$a, $g, $r, en $t, gescheiden door een spatie; voorlooptekst "Bevat: " of "bevat: " verwijderd
+rule "Primo VE - addtitle 246"
+# OTB regel aangepast zoals in BO (lds02)
 	when
-        	MARC."505" has any "a,g,r,t"
+		MARC is "246"."a" AND
+		MARC."940"."a" equals "collection_guide"
 	then
-        	set TEMP"1" to MARC."505" subfields "a,g,r,t" delimited by " " remove substring using regex "^[bB]evat:[ ]?"
-        	create pnx."display"."contents" with TEMP"1"
+		create pnx."display"."addtitle" with MARC."246"."a"
 end
 
-rule "Prima_Display - contents 880-505"
-# OTB: MARC-tag 880 gelinked aan 505, zonder numerieke subvelden
+rule "Primo VE - addtitle 246_2"
+# OTB regel aangepast zoals in BO (lds04)
 	when
-		MARC is "880" AND
-		MARC."880"."6" match "505-.*"
+		MARC."246" has any "a,b" AND
+		MARC."956"."a" equals "Photographs."
 	then
-		create pnx."display"."contents" with MARC "880" excluding num subfields without sort
+		create pnx."display"."addtitle" with MARC."246" sub without sort "a,b"
 end
 ```
