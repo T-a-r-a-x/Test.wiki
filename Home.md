@@ -1,6 +1,6 @@
 Test NR Display and Local Notes
 
-nr.Field	Display label
+nr.	Field	Display label
 1. addtitle	Other title
 1. contents	Contents
 1. contributor	Contributor
@@ -38,75 +38,4 @@ nr.Field	Display label
 1. series	Series
 1. title	Title
 1. vertitle	Vernacular Title
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
