@@ -1,9 +1,9 @@
 Test NR Display and Local Notes
 
-| Field		| Display label		| MARC-fields affected	|
-----------------|---------------------- |-----------------------| 
-| addtitle	| Other title		|
-| contents	| Contents		|
+| Field		| Display label		| MARC-fields affected	| Specifics	|
+----------------|---------------------- |-----------------------| --------------|
+| addtitle	| Other title		| 246 | Collection Guides and Photographs|
+| contents	| Contents		| 505, 880-505| | 
 | contributor	| Contributor		|
 | creationdate	| Creation date		|
 | creator	| Creator		|
