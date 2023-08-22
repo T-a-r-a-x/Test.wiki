@@ -1,4 +1,4 @@
-addtitle NR
+addtitle NR:
 
 ```
 rule "Primo VE - addtitle 246"
